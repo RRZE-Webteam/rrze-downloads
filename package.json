@@ -61,7 +61,7 @@
     "@wordpress/scripts": "^35.0.0",
     "@wordpress/server-side-render": "^6.31.0",
     "sass": "^1.104.0",
-    "terser": "^5.51.2",
+    "terser": "^5.51.4",
     "typescript": "^6.0.0"
   }
 }
